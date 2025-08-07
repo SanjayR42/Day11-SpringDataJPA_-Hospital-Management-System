@@ -1,0 +1,10 @@
+com\example\hospital\entity\MedicalRecord.class
+com\example\hospital\controller\HospitalController.class
+com\example\hospital\entity\Appointment.class
+com\example\hospital\repository\MedicalRecordRepository.class
+com\example\hospital\entity\Doctor.class
+com\example\hospital\repository\AppointmentRepository.class
+com\example\hospital\entity\Patient.class
+com\example\hospital\HospitalManagementApplication.class
+com\example\hospital\repository\DoctorRepository.class
+com\example\hospital\repository\PatientRepository.class
